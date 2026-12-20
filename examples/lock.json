@@ -1,0 +1,6 @@
+{
+  "name": "lock-sync",
+  "intent": "Keep direct dependency declarations in sync with the root npm lock entry.",
+  "test": "lock.mjs",
+  "inputs": ["package.json", "package-lock.json"]
+}

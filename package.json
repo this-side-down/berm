@@ -1,0 +1,6 @@
+{
+  "name":"berm","version":"0.2.0","license":"MIT","type":"module",
+  "bin":{"berm":"./berm.mjs","berm-checks":"./berm.mjs"},"engines":{"node":">=22.13"},
+  "scripts":{"start":"node berm.mjs","test":"node --test test/*.test.mjs"},
+  "files":["*.mjs","*.html","*.css","*.js","checks.json","examples","test","LICENSE","README.md","CARD.md","PROOF.md"]
+}

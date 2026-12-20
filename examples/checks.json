@@ -1,0 +1,8 @@
+{
+  "checks": [
+    {"name":"lock-sync","intent":"Check root dependency declarations against the npm lock.","inputs":["package.json","package-lock.json"],"test":"lock.mjs"},
+    {"name":"typecheck","intent":"Install dependencies and run the project typecheck.","mode":"workspace","allowWorkspaceExecution":true,
+      "watchPaths":["package.json","package-lock.json","tsconfig.json"],
+      "steps":[{"name":"install","command":"npm","args":["ci"]},{"name":"types","command":"npm","args":["run","typecheck"]}]}
+  ]
+}

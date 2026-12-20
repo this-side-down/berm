@@ -1,0 +1,7 @@
+{
+  "retry-budget": {
+    "intent": "Keep cumulative retry delays strictly below the budget.",
+    "inputs": ["delays.json", "budget.json"],
+    "test": "retry-budget.mjs"
+  }
+}

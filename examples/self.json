@@ -1,0 +1,8 @@
+{
+  "name": "berm-tests",
+  "mode": "workspace",
+  "allowWorkspaceExecution": true,
+  "intent": "Run the offline verification suite on the selected Git tree.",
+  "watchPaths": ["test/berm.test.mjs", "examples/self.json"],
+  "steps": [{"name":"suite","command":"node","args":["--test","test/berm.test.mjs"],"timeoutMs":120000}]
+}

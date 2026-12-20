@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Berm · Local verification</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap top">
+      <div class="brand" aria-label="Berm">
+        <svg class="contour" viewBox="0 0 40 32" width="38" height="30" aria-hidden="true">
+          <path d="M2 17C10 17 10 6 19 6S28 17 38 17" stroke="currentColor"/>
+          <path d="M2 23C12 23 12 13 19 13S27 23 38 23" stroke="var(--earth)"/>
+          <path d="M2 29H38" stroke="currentColor"/>
+        </svg>
+        <span class="brand-word">Berm</span>
+      </div>
+      <nav aria-label="Views">
+        <button id="review" aria-pressed="true">Review</button>
+        <button id="history" aria-pressed="false">History</button>
+      </nav>
+      <button id="connect" class="quiet">Connect agent</button>
+    </div>
+  </header>
+
+  <main class="wrap page">
+    <div class="meta-bar">
+      <span id="local" class="tag">Local</span>
+      <span id="branch" class="mono"></span>
+      <button id="reload" class="quiet" title="Recheck current Git inputs">Refresh</button>
+    </div>
+
+    <section id="view" aria-live="polite">Reading local verification state…</section>
+
+    <footer class="foot">
+      <span>Local observation · Advisory · Decisions remain with the owner</span>
+      <button id="export" class="quiet">Export evidence</button>
+    </footer>
+  </main>
+
+  <dialog id="modal">
+    <div class="modalbar">
+      <strong id="title"></strong>
+      <button id="close" class="quiet" aria-label="Close">Close</button>
+    </div>
+    <div id="body"></div>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
